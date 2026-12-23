@@ -1,0 +1,12 @@
+name: linc03112-par1
+channels:
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.11
+  - numpy>=1.26
+  - scipy>=1.11
+  - matplotlib>=3.8
+  - pip
+  - pip:
+    - -r requirements.txt

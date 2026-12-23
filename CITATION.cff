@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this software or cached analytical dataset, please cite it as below."
+title: "LINC03112-42 Primate Dual-Gate Translational Brake & PAR1 Dosage Reproducibility Package"
+version: "1.0.0"
+date-released: "2026-12-19"
+license: "MIT"
+authors:
+  - family-names: "González-Paz"
+    given-names: "Lenin"
+    email: "lgonzalezpaz@gmail.com"
+    affiliation: "Laboratorio de Modelado, Dinámica y Bioquímica Subcelular, Centro de Biomedicina Molecular Dr. Humberto Fernández-Morán (CBM), IVIC Sede Zulia, Maracaibo, Venezuela"
+keywords:
+  - LINC03112
+  - microprotein
+  - PAR1
+  - autism spectrum disorder
+  - G-quadruplex
+  - uORF
+  - nonsense-mediated decay
+  - Sec61 translocon
